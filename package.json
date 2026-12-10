@@ -1,0 +1,62 @@
+{
+  "name": "@gxx-labs/dsh-style-lab",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Style Lab: restyle an image with 8 art presets, compare before and after with a slider, and switch image-generation models.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "service.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "style-transfer",
+    "image-generation",
+    "img2img",
+    "nano-banana"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gxx950224/style-lab-dsh.git"
+  },
+  "homepage": "https://github.com/gxx950224/style-lab-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/gxx950224/style-lab-dsh/issues"
+  },
+  "author": "gxx950224",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

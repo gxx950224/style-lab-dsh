@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+# 本插件的数据目录从不落在仓库里
+providers.json
+projects/

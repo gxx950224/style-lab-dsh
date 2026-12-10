@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Style lab",
+    "description": "Restyle one image with 8 art presets (oil, anime, watercolor, cyberpunk, ukiyo-e, pixel, 3D figurine, pencil sketch) plus your own direction, compare before and after with a drag slider, keep a version strip, and switch image-generation models. Pick a source in the left panel, choose a style, then apply. Each run sends the source image and prompt to the image endpoint you configured, so it spends that provider's quota.",
+    "detail": "docs/DETAIL.md"
+  }
+}
