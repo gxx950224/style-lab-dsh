@@ -4,3 +4,6 @@ node_modules/
 # 本插件的数据目录从不落在仓库里
 providers.json
 projects/
+
+# 发布产物
+*.tgz
